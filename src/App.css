@@ -1,0 +1,27 @@
+b{
+    color: yellow;
+}
+
+.car{
+    width: 650px;
+    height: 450px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+     padding-left: 70px;
+     padding-top: 80px;
+}
+ span{
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    margin-right: 80px;
+ }
+ .box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 700px;
+ }
+ 
